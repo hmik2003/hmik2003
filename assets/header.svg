@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t">
+<title id="t">Ibrahim Kayani, SQA Engineer. Software testing and test automation.</title>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  .name { font-size: 60px; font-weight: 700; fill: #f4fbf6; letter-spacing: -1px; }
+  .role { font-size: 27px; fill: #b9d8c5; }
+  .label { font-size: 20px; fill: #d5e9dc; text-anchor: middle; }
+  .wire { stroke: #2c5140; stroke-width: 6; stroke-linecap: round; }
+  .live { stroke: #3fb96b; stroke-width: 6; stroke-linecap: round; stroke-dasharray: 980; animation: run 3.2s 0.3s linear both; }
+  .off { fill: #17382a; stroke: #3b6650; stroke-width: 3; }
+  .on { fill: #3fb96b; animation: show 0.25s var(--on) ease-out both; }
+  .tick { fill: none; stroke: #ffffff; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 30; animation: draw 0.3s calc(var(--on) + 0.1s) ease-out both; }
+  .glow { fill: #6df09a; opacity: 0.16; animation: show-glow 0.4s var(--on) ease-out backwards, twinkle 3.4s var(--twinkle) ease-in-out infinite; }
+  @keyframes run { from { stroke-dashoffset: 980; } to { stroke-dashoffset: 0; } }
+  @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes show-glow { from { opacity: 0; } to { opacity: 0.16; } }
+  @keyframes draw { from { stroke-dashoffset: 30; } to { stroke-dashoffset: 0; } }
+  @keyframes twinkle { 0%, 100% { opacity: 0.16; } 50% { opacity: 0.42; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect width="1200" height="360" rx="20" fill="#0f2a1e"/>
+<text class="name" x="86" y="104">Ibrahim Kayani</text>
+<text class="role" x="88" y="150">SQA Engineer. I test products by hand and with automation.</text>
+<line class="wire" x1="110" y1="262" x2="1090" y2="262"/>
+<line class="live" x1="110" y1="262" x2="1090" y2="262"/>
+<g style="--on:0.50s;--twinkle:4.60s"><circle class="glow" cx="110" cy="262" r="38"/><circle class="off" cx="110" cy="262" r="21"/><circle class="on" cx="110" cy="262" r="21"/><path class="tick" d="M101 263 l6 7 l12 -14"/><text class="label" x="110" y="320">UI</text></g>
+<g style="--on:1.05s;--twinkle:4.97s"><circle class="glow" cx="306" cy="262" r="38"/><circle class="off" cx="306" cy="262" r="21"/><circle class="on" cx="306" cy="262" r="21"/><path class="tick" d="M297 263 l6 7 l12 -14"/><text class="label" x="306" y="320">API</text></g>
+<g style="--on:1.60s;--twinkle:5.34s"><circle class="glow" cx="502" cy="262" r="38"/><circle class="off" cx="502" cy="262" r="21"/><circle class="on" cx="502" cy="262" r="21"/><path class="tick" d="M493 263 l6 7 l12 -14"/><text class="label" x="502" y="320">Database</text></g>
+<g style="--on:2.15s;--twinkle:5.71s"><circle class="glow" cx="698" cy="262" r="38"/><circle class="off" cx="698" cy="262" r="21"/><circle class="on" cx="698" cy="262" r="21"/><path class="tick" d="M689 263 l6 7 l12 -14"/><text class="label" x="698" y="320">Visual</text></g>
+<g style="--on:2.70s;--twinkle:6.08s"><circle class="glow" cx="894" cy="262" r="38"/><circle class="off" cx="894" cy="262" r="21"/><circle class="on" cx="894" cy="262" r="21"/><path class="tick" d="M885 263 l6 7 l12 -14"/><text class="label" x="894" y="320">Accessibility</text></g>
+<g style="--on:3.25s;--twinkle:6.45s"><circle class="glow" cx="1090" cy="262" r="38"/><circle class="off" cx="1090" cy="262" r="21"/><circle class="on" cx="1090" cy="262" r="21"/><path class="tick" d="M1081 263 l6 7 l12 -14"/><text class="label" x="1090" y="320">Load</text></g>
+</svg>
