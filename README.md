@@ -1,6 +1,6 @@
 <img src="assets/header.svg" alt="Ibrahim Kayani, SQA Engineer. A test pipeline turns green: UI, API, database, visual, accessibility and load." width="100%" />
 
-I am a software engineer from Islamabad. I test products by hand and with automation, manage technical projects, and build AI tools that review tickets and code. Today I lead quality for SpatialSense, a 3D construction platform, and sign off its release every week.
+I am a software engineer from Islamabad. I test products by hand and with automation, manage technical projects, and build AI tools that optimize engineering workflows. I lead quality from the first requirement to the release sign-off, and I own the delivery.
 
 **[Portfolio](https://ibrahim-kayani.vercel.app)** · **[LinkedIn](https://linkedin.com/in/hmik)** · **[ikayani.work@gmail.com](mailto:ikayani.work@gmail.com)**
 
