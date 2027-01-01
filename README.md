@@ -17,10 +17,11 @@ They run every day. The badges show the latest result.
 | **[playwright-bdd-framework](https://github.com/hmik2003/playwright-bdd-framework)** | [![Tests](https://github.com/hmik2003/playwright-bdd-framework/actions/workflows/tests.yml/badge.svg)](https://github.com/hmik2003/playwright-bdd-framework/actions/workflows/tests.yml) | Business rules in plain English with Gherkin and Pytest-BDD. [Read the rules](https://hmik2003.github.io/playwright-bdd-framework/) |
 | **[playwright-visual-regression](https://github.com/hmik2003/playwright-visual-regression)** | [![Tests](https://github.com/hmik2003/playwright-visual-regression/actions/workflows/tests.yml/badge.svg)](https://github.com/hmik2003/playwright-visual-regression/actions/workflows/tests.yml) | How pages look, compared pixel by pixel in light and dark. Notices a button that moves by 2 pixels. [Gallery](https://hmik2003.github.io/playwright-visual-regression/) |
 
-## AI tools for QA teams
+## AI and agentic testing
 
 | Repository | Latest run | What it does |
 | --- | --- | --- |
+| **[agentic-testing](https://github.com/hmik2003/agentic-testing)** | [![Hunt](https://github.com/hmik2003/agentic-testing/actions/workflows/hunt.yml/badge.svg)](https://github.com/hmik2003/agentic-testing/actions/workflows/hunt.yml) | I hid 10 bugs in a small online shop and let 2 AI agents test it. They caught 9. [Watch the bugs get caught](https://hmik2003.github.io/agentic-testing/) |
 | **[provepr-showcase](https://github.com/hmik2003/provepr-showcase)** | [![Tests](https://github.com/hmik2003/provepr-showcase/actions/workflows/tests.yml/badge.svg)](https://github.com/hmik2003/provepr-showcase/actions/workflows/tests.yml) | ProvePR checks whether a pull request does what its Jira ticket asked for. ProveTicket checks whether a ticket is clear enough to build. A demo version without any company data. |
 
 ## What I work with
